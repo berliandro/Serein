@@ -78,4 +78,11 @@ Recorded as `F-022` in `audit-kit/reports/FINDINGS.md`.
 - [x] `cargo audit` on the exact lockfile.
 - [x] portable install under `%LOCALAPPDATA%\Programs\Serein`.
 - [ ] launch + throwaway Discord account login (user action).
-- [ ] GitHub fork creation/push (blocked on GitHub authentication).
+
+## GitHub fork
+
+- Fork: https://github.com/berliandro/Serein (public, default branch `main`)
+- Pushed branch: `stable` at `46e993d5ceec53a3aff31e0bacae592f8bf568e7`
+- Pushed tag: `audited-6d1fa13` → `6d1fa13f776545492a0250ca3973c54890d8a286`
+- GitHub Actions: **disabled** on the fork (`{"enabled":false}`).
+- Local audit clone remains `repo/`; `upstream` remote points at ViceVerse-cz/Serein for future controlled diffs.
